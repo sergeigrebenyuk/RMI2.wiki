@@ -18,7 +18,7 @@ This is Java application, designed for CCD/CMOS camera-based fluorescence measur
 ##Instructions to compile and run
 
 1. JDK 1.6 (for uManager plugins) and Netbeans 8+/JDK1.7+ installed. This is a Netbeans project, and is expected to compile without problems.
-1. If you don’t have experience in writing plugins for uManager, please read this and this before trying to compile the project. 
+1. If you don’t have experience in writing plugins for uManager, please read [this](https://micro-manager.org/wiki/Micro-Manager_Programming%20Guide) and [this](https://micro-manager.org/wiki/Version_2.0#Important_Note_Regarding_Netbeans) before trying to compile the project. 
 1. In order to use the plugin, place RMI2.jar to \Micro-Manager-2.0beta\mmplugins
 1. Place org-jdesktop-layout.jar and swing-layout-1.0.4.jar to \Micro-Manager-2.0beta\plugins\Micro-Manager
 
