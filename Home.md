@@ -13,7 +13,7 @@ This is Java application, designed for CCD/CMOS camera-based fluorescence measur
 ##Requirements
 	
 * Works within uManager 2.0 framework (https://micro-manager.org/) as a plugin (based on API 2.0)
-* Requires either LPT port or other digital state device (e.g. NI card with digital outs) to control Sutter filter wheel.
+* Requires either LPT port or other digital state device (e.g. NI card with digital outs) to control Sutter filter wheel and camera shutter.
 
 ##Instructions to compile and run
 
