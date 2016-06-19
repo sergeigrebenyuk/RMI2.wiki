@@ -1,1 +1,1 @@
-![fgdfgdfg](https://drive.google.com/file/d/0BwLySB_T2emmZkNSdngtV1lkVFU/view?usp=sharing)
+Wiring diagram
