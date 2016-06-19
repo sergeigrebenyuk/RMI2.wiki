@@ -1,1 +1,1 @@
-![](C:\Users\sg\Documents\RMI connections.jpg)
+![](https://drive.google.com/open?id=0BwLySB_T2emmZkNSdngtV1lkVFU)
