@@ -1,1 +1,9 @@
-Wiring diagram
+A non-real-time nature of Windows does not allow precise timing of the hardware. On the other hand, one needs to open and close the shutter at specific instants of time. Scientific grade cameras normally offer a way to synchronize their work with  the other equipment exposing dedicated TTL lines. In our case, a simple wiring of _SCAN ACTIVE_ TTL output of Princton Instruments CCD camera with the dedicated input of Sutter Lambda 10-2 controller (pin 14 of 25-pin connector) solves the problem partially. There are certain aspects, however, explained below.
+
+![](https://github.com/sergeigrebenyuk/RMI2/blob/master/RMI%20connections2.png)
+
+1. Mechanical shutter can't open/close instantly and by the time the camera starts reading a frame, the shutter just starts to open. In most applications this issue may be considered as non-critical.
+2. Filter wheel needs some time to settle in the new position upon switching the filter. In this software, an experimentally determined pause is introduced between commanding new filter position and acquiring an image.
+
+
+
