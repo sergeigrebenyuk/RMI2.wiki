@@ -3,7 +3,7 @@ A non-real-time nature of Windows does not allow precise timing of the hardware.
 ![](https://github.com/sergeigrebenyuk/RMI2/blob/master/RMI%20connections2.png)
 
 1. Mechanical shutter can't open/close instantly and by the time the camera starts reading a frame, the shutter just starts to open. In most applications this issue may be considered as non-critical.
-2. Filter wheel needs some time to settle in the new position upon switching the filter. In this software, an experimentally determined pause is introduced between commanding new filter position and acquiring an image.
+2. Filter wheel needs some time to settle in the new position upon switching the filter. In this software, I introduce a pause (which is determined experimentally) between commanding new filter position and acquiring an image.
 
 
 
