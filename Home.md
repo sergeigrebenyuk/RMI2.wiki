@@ -4,11 +4,13 @@ This is Java application, designed for CCD/CMOS camera-based fluorescence measur
 
 ## Features
 
-* Automated experimental flow. Describe experimental stages once. Then, put your sample, press Start and wait.
-* Automatic management of experimental data/labnotes storage. All naming, saving, comment templating is done automatically.
 * Designed with ratiometric imaging tasks in mind.
+* Automatic management of experimental data/labnotes storage. All naming, saving, comment templating is done automatically.
 * Online and offline analysis of fluorescence in ROIs with automatic background correction.
 * Works on Windows, expected (but not tested) to work on MacOS.
+
+Coming soon:
+* Automated experimental flow. Describe your drug application order and timing once. Then, put your sample, press Start and wait. (Requires remotely controlled valves)
 
 ##Requirements
 	
