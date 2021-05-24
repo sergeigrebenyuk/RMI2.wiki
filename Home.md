@@ -1,3 +1,5 @@
+![](https://github.com/sergeigrebenyuk/RMI2/blob/master/scheme.png)
+
 # Ratiometric Imaging plugin for uManager
 
 This is Java application, designed for CCD/CMOS camera-based fluorescence measurements.
